@@ -6,8 +6,6 @@ Aalto produce page can be found at: [[http://wiki.fasterxml.com/AaltoHome]].
 
 === Documentation ===
 
-==== JavaDocs ====
-
 * 0.9.7-SNAPSHOT: [[JavaDoc | http://FasterXML.github.com/aalto-xml/javadoc/0.9.7-SNAPSHOT/]]
 
 === Artifacts ===
