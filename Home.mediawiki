@@ -1,16 +1,16 @@
-h1. Home: Aalto XML processor
+== Home: Aalto XML processor ==
 
 Aalto XML processor is an ultra-high performance Stax XML processor (parser, gemerator) implementation. It also implements SAX2 API, as well as Stax2 extension (http://wiki.fasterxml.com/WoodstoxStax2) to core Stax API.
 
 Aalto produce page can be found at: [[http://wiki.fasterxml.com/AaltoHome]].
 
-h2. Documentation
+=== Documentation ===
 
 JavaDocs:
 
 * 0.9.7-SNAPSHOT: [[JavaDoc | http://FasterXML.github.com/aalto-xml/javadoc/0.9.7-SNAPSHOT/]]
 
-h2. Artifacts
+=== Artifacts ===
 
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
