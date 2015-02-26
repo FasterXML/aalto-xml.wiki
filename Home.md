@@ -8,7 +8,7 @@ Aalto product page can be found at: [[http://wiki.fasterxml.com/AaltoHome]].
 
 ### Usage
 
-* [Async parsing](Code-sample:-Async-parsing)
+* [[Async parsing | Code-sample:-Async-parsing]]
 
 ### Javadocs
 
