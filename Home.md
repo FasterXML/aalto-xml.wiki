@@ -1,6 +1,6 @@
 ## Home: Aalto XML processor
 
-Aalto XML processor is an ultra-high performance Stax XML processor (parser, gemerator) implementation. It also implements SAX2 API, as well as Stax2 extension (http://wiki.fasterxml.com/WoodstoxStax2) to core Stax API.
+Aalto XML processor is an ultra-high performance Stax XML processor (parser, generator) implementation. It also implements SAX2 API, as well as Stax2 extension (http://wiki.fasterxml.com/WoodstoxStax2) to core Stax API.
 
 Aalto product page can be found at: [[http://wiki.fasterxml.com/AaltoHome]].
 
