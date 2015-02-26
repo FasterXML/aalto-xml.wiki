@@ -15,6 +15,8 @@ Document we use is very simple
 
 ### Code
 
+With such simple content, here is code adapted from unit tests. It is not minimal in any way, and is intended to show specific mechanisms used. Real production code would look somewhat different because feeding of input would be based on reading it from some external source (network socket, file), most likely using non-blocking input handling (NIO) and/or callbacks.
+
 ```java
 AsyncXMLInputFactory inputF = new InputFactoryImpl(); // sub-class of XMLStreamReader2
 // two choices for input feeding: byte[] or ByteBuffer. Here we use former:
