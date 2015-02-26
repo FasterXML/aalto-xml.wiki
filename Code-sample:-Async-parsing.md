@@ -46,7 +46,7 @@ assertEquals("root", parser.getLocalName());
 assertTokenType(AsyncXMLStreamReader.EVENT_INCOMPLETE, parser.next());
 
 // and if we now ran out of data need to indicate that too
-parser..getInputFeeder().endOfInput();
+parser.getInputFeeder().endOfInput();
 // which lets us conclude parsing
 assertTokenType(XMLStreamConstants.END_DOCUMENT, parser.next());
 parser.close();
