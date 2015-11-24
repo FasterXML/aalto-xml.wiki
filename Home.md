@@ -12,7 +12,7 @@ Aalto product page can be found at: [[http://wiki.fasterxml.com/AaltoHome]].
 
 ### Javadocs
 
-* 1.0: [[JavaDoc | http://FasterXML.github.com/aalto-xml/javadoc/1.0/]]
+* [[1.0 | http://FasterXML.github.com/aalto-xml/javadoc/1.0/]]
 
 ## Artifacts
 
