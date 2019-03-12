@@ -23,5 +23,6 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories:
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]],from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 Here are quick links to the central Maven repository for manual downloading:
 
+* 1.2.0: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.2.0/aalto-xml-1.2.0.jar) (released 12-Mar-2019) -- the first version with JDK9+ `module-info`
 * 1.1.1: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.1.1/aalto-xml-1.1.1.jar) (released 18-Sep-2018)
 * 1.0.0: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.0.0/aalto-xml-1.0.0.jar) (released 23-Nov-2015)
