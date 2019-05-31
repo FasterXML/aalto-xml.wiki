@@ -36,7 +36,7 @@ assertTokenType(AsyncXMLStreamReader.EVENT_INCOMPLETE, parser.next());
 
 // at this point, must feed more data:
 byte[] input_part2 = "ue</root>".getBytes("UTF-8");
-parser.getInputFeeder().feedInput(input_part2);
+parser.getInputFeeder().feedInput(input_part2, 0, input_part2.length);
 
 // and can parse that
 assertTokenType(XMLStreamConstants.CHARACTERS, parser.next());
