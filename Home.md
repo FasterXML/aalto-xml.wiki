@@ -10,7 +10,8 @@ Aalto XML processor is an ultra-high performance Stax XML processor (parser, gen
 
 ### Javadocs
 
-* [1.1](http://FasterXML.github.com/aalto-xml/javadoc/1.1/) (NEW! 03-Apr-2018)
+* [1.2](http://FasterXML.github.com/aalto-xml/javadoc/1.2/)
+* [1.1](http://FasterXML.github.com/aalto-xml/javadoc/1.1/)
 * [1.0](http://FasterXML.github.com/aalto-xml/javadoc/1.0/)
 
 ## Artifacts
@@ -23,6 +24,6 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories:
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]],from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 Here are quick links to the central Maven repository for manual downloading:
 
-* 1.2.0: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.2.0/aalto-xml-1.2.0.jar) (released 12-Mar-2019) -- the first version with JDK9+ `module-info`
+* 1.2.1: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.2.1/aalto-xml-1.2.1.jar) (released 14-Sep-2019) -- With JDK9+ `module-info`; `BufferRecycler` fix
 * 1.1.1: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.1.1/aalto-xml-1.1.1.jar) (released 18-Sep-2018)
 * 1.0.0: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.0.0/aalto-xml-1.0.0.jar) (released 23-Nov-2015)
