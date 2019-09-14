@@ -6,7 +6,7 @@ Aalto XML processor is an ultra-high performance Stax XML processor (parser, gen
 
 ### Usage
 
-* [Async parsing](Code-sample:-Async-parsing)
+* [Async parsing](./Code-sample:-Async-parsing)
 
 ### Javadocs
 
