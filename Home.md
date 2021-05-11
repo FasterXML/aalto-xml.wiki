@@ -14,7 +14,7 @@ Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) conven
 
 Released on May 11, 2021. Fixes included:
 
-* #65: Support disabling General Entity Reference replacement in attribute values (using new `AaltoInputProperties.P_RETAIN_ATTRIBUTE_GENERAL_ENTITIES` property for SAX and Stax)
+* [#65](../issues/65): Support disabling General Entity Reference replacement in attribute values (using new `AaltoInputProperties.P_RETAIN_ATTRIBUTE_GENERAL_ENTITIES` property for SAX and Stax)
 * Fix minor offset check bug in `AsyncByteArrayScanner`/`AsyncByteBufferScanner`
 
 ## Documentation
