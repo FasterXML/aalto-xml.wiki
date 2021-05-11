@@ -10,7 +10,9 @@ Aalto is licensed under Apache License 2.0 (https://www.apache.org/licenses/LICE
 
 Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](https://semver.org) from external user perspective.
 
-### 1.3.0 (11-May-2021)
+### 1.3.0
+
+Released on May 11, 2021. Fixes included:
 
 * #65: Support disabling General Entity Reference replacement in attribute values (using new `AaltoInputProperties.P_RETAIN_ATTRIBUTE_GENERAL_ENTITIES` property for SAX and Stax)
 * Fix minor offset check bug in `AsyncByteArrayScanner`/`AsyncByteBufferScanner`
