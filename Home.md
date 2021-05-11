@@ -2,6 +2,19 @@
 
 Aalto XML processor is an ultra-high performance Stax XML processor (parser, generator) implementation. It also implements SAX2 API, as well as [Stax2 extension](https://github.com/FasterXML/stax2-api) to core Stax API.
 
+## Licensing
+
+Aalto is licensed under Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt).
+
+## Releases
+
+Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](https://semver.org) from external user perspective.
+
+### 1.3.0 (11-May-2021)
+
+* #65: Support disabling General Entity Reference replacement in attribute values (using new `AaltoInputProperties.P_RETAIN_ATTRIBUTE_GENERAL_ENTITIES` property for SAX and Stax)
+* Fix minor offset check bug in `AsyncByteArrayScanner`/`AsyncByteBufferScanner`
+
 ## Documentation
 
 ### Usage
