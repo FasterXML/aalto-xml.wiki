@@ -10,10 +10,10 @@ Aalto XML processor is an ultra-high performance Stax XML processor (parser, gen
 
 ### Javadocs
 
-* [1.3](http://FasterXML.github.com/aalto-xml/javadoc/1.3/)
-* [1.2](http://FasterXML.github.com/aalto-xml/javadoc/1.2/)
-* [1.1](http://FasterXML.github.com/aalto-xml/javadoc/1.1/)
-* [1.0](http://FasterXML.github.com/aalto-xml/javadoc/1.0/)
+* [1.3](http://FasterXML.github.io/aalto-xml/javadoc/1.3/)
+* [1.2](http://FasterXML.github.io/aalto-xml/javadoc/1.2/)
+* [1.1](http://FasterXML.github.io/aalto-xml/javadoc/1.1/)
+* [1.0](http://FasterXML.github.io/aalto-xml/javadoc/1.0/)
 
 ## Artifacts
 
