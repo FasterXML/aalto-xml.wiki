@@ -10,6 +10,12 @@ Aalto is licensed under Apache License 2.0 (https://www.apache.org/licenses/LICE
 
 Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](https://semver.org) from external user perspective.
 
+### 1.3.1
+
+Released on January 14, 2022. Fixes included:
+
+* [#75](../issues/75): Fixing a bug when multi-byte characters were split
+
 ### 1.3.0
 
 Released on May 11, 2021. Fixes included:
