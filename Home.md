@@ -10,6 +10,12 @@ Aalto is licensed under Apache License 2.0 (https://www.apache.org/licenses/LICE
 
 Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](https://semver.org) from external user perspective.
 
+### 1.3.2
+
+Released on April 25, 2022. Fixes included:
+
+* [#78](../issues/78): Async parsing turns &quot; inside element content into apostrophe
+
 ### 1.3.1
 
 Released on January 14, 2022. Fixes included:
