@@ -10,6 +10,15 @@ Aalto is licensed under Apache License 2.0 (https://www.apache.org/licenses/LICE
 
 Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](https://semver.org) from external user perspective.
 
+### 1.3.3
+
+Released on June 7, 2024. Fixes included:
+
+* [#86](../issues/86): Multi-byte characters are split in `writeCData()` if first byte sits right at the end of the buffer
+* [#90](../issues/90): Update stax2-api dep to 4.2.2 (from 4.2)
+* [#91](../issues/91): Multi-byte characters are split in `writeComment()` if first byte sits right at the end of the buffer
+* [#93](../issues/93): Multi-byte characters are split in `writePI()` if first byte sits right at the end of the buffer
+
 ### 1.3.2
 
 Released on April 25, 2022. Fixes included:
