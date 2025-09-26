@@ -10,6 +10,12 @@ Aalto is licensed under Apache License 2.0 (https://www.apache.org/licenses/LICE
 
 Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](https://semver.org) from external user perspective.
 
+### 1.3.4
+
+Released on September 26, 2025.
+
+Only changes were to publishing (via Sonatype Central) and Maven build; no functional changes
+
 ### 1.3.3
 
 Released on June 7, 2024. Fixes included:
@@ -61,7 +67,7 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories:
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]],from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 Here are quick links to the central Maven repository for manual downloading:
 
-* 1.3.0: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.3.0/aalto-xml-1.3.0.jar) (released 11-May-2021)
+* 1.3.4: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.3.4/aalto-xml-1.3.4.jar) (released 26-Sep-2025)
 * 1.2.2: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.2.2/aalto-xml-1.2.2.jar) (released 14-Sep-2019) -- With JDK9+ `module-info`; `BufferRecycler` fix
 * 1.1.1: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.1.1/aalto-xml-1.1.1.jar) (released 18-Sep-2018)
 * 1.0.0: [jar](http://repo2.maven.org/maven2/com/fasterxml/aalto-xml/1.0.0/aalto-xml-1.0.0.jar) (released 23-Nov-2015)
