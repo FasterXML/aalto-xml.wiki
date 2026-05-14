@@ -10,6 +10,16 @@ Aalto is licensed under Apache License 2.0 (https://www.apache.org/licenses/LICE
 
 Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](https://semver.org) from external user perspective.
 
+### 1.4.0
+
+Not yet released
+
+* [#56](../issues/56): Aalto writes too many default namespace `xmlns` attributes if `IS_REPAIRING_NAMESPACES` enabled
+* [#105](../issues/105): Change JDK baseline to Java 8 (from 1.6)
+* Fix `Utf32Reader` constructor: previously failed to assign input stream, buffer and pointer fields, so UTF-32 documents always parsed as empty.
+* Update `oss-parent` dep to v79
+* Update `stax2-api` dep to 4.3.0 (from 4.2.2)
+
 ### 1.3.4
 
 Released on September 26, 2025.
