@@ -15,6 +15,7 @@ Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) conven
 Not yet released
 
 * [#56](../issues/56): Aalto writes too many default namespace `xmlns` attributes if `IS_REPAIRING_NAMESPACES` enabled
+* [#97](../pull/97): `NsBinding#createDefaultNs` uses `null` instead of `XMLConstants.DEFAULT_NS_PREFIX`
 * [#105](../issues/105): Change JDK baseline to Java 8 (from 1.6)
 * Fix `Utf32Reader` constructor: previously failed to assign input stream, buffer and pointer fields, so UTF-32 documents always parsed as empty.
 * Update `oss-parent` dep to v79
