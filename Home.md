@@ -17,6 +17,7 @@ Not yet released
 * [#56](../issues/56): Aalto writes too many default namespace `xmlns` attributes if `IS_REPAIRING_NAMESPACES` enabled
 * [#66](../issues/66): `XMLReaderImpl.getAttributeValue(String, String)` does not ignore namespace if `null` (should as per Stax API)
 * [#73](../issues/73): `getLocation()` character offset doesn't count xml prolog for non-utf8 documents
+* [#79](../issues/79): DTD RootName only returned correctly if it consists of a multiple of 4 bytes
 * [#97](../issues/97): `NsBinding#createDefaultNs` uses `null` instead of `XMLConstants.DEFAULT_NS_PREFIX`
 * [#105](../issues/105): Change JDK baseline to Java 8 (from 1.6)
 * Fix `Utf32Reader` constructor: previously failed to assign input stream, buffer and pointer fields, so UTF-32 documents always parsed as empty.
