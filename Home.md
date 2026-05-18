@@ -14,6 +14,7 @@ Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) conven
 
 Not yet released
 
+* [#5](../issues/5): Complete validation implementation of `XMLStreamWriter`
 * [#56](../issues/56): Aalto writes too many default namespace `xmlns` attributes if `IS_REPAIRING_NAMESPACES` enabled
 * [#66](../issues/66): `XMLReaderImpl.getAttributeValue(String, String)` does not ignore namespace if `null` (should as per Stax API)
 * [#73](../issues/73): `getLocation()` character offset doesn't count xml prolog for non-utf8 documents
