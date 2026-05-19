@@ -21,6 +21,7 @@ Not yet released
 * [#79](../issues/79): DTD RootName only returned correctly if it consists of a multiple of 4 bytes
 * [#80](../issues/80): SAX `Attributes.getValue(String qName)` sometimes returns values from previous elements
 * [#97](../issues/97): `NsBinding#createDefaultNs` uses `null` instead of `XMLConstants.DEFAULT_NS_PREFIX`
+* [#100](../issues/100): Character sequence "]]" is not fully written inside CDATA section: one "]" is discarded
 * [#105](../issues/105): Change JDK baseline to Java 8 (from 1.6)
 * Fix `Utf32Reader` constructor: previously failed to assign input stream, buffer and pointer fields, so UTF-32 documents always parsed as empty.
 * Update `oss-parent` dep to v79
