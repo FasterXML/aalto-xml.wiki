@@ -23,6 +23,7 @@ Not yet released
 * [#97](../issues/97): `NsBinding#createDefaultNs` uses `null` instead of `XMLConstants.DEFAULT_NS_PREFIX`
 * [#100](../issues/100): Character sequence "]]" is not fully written inside CDATA section: one "]" is discarded
 * [#105](../issues/105): Change JDK baseline to Java 8 (from 1.6)
+* [#116](../issues/116): Convert tests from JUnit 4 to JUnit 5
 * Fix `Utf32Reader` constructor: previously failed to assign input stream, buffer and pointer fields, so UTF-32 documents always parsed as empty.
 * Update `oss-parent` dep to v79
 * Update `stax2-api` dep to 4.3.0 (from 4.2.2)
