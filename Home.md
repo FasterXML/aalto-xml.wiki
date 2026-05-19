@@ -12,7 +12,7 @@ Aalto follows [Apache versioning](https://apr.apache.org/versioning.html) conven
 
 ### 1.4.0
 
-Not yet released
+Released on May 19, 2026.
 
 * [#5](../issues/5): Complete validation implementation of `XMLStreamWriter`
 * [#56](../issues/56): Aalto writes too many default namespace `xmlns` attributes if `IS_REPAIRING_NAMESPACES` enabled
